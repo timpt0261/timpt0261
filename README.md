@@ -1,6 +1,6 @@
 # About Me
 
-Hey there! I'm Reuben Chavez, an ambitious Game Developer located in the Bay Area. I specialize in the Unity Game Engine and have been using it for over 5+ years. I am interested in taking new programming challenges and designing fun game mechanics with the aspiration to lead a new generation of passionate game developers.
+Hey there! I'm Reuben Chavez, an ambitious Game Developer located in the Bay Area. I specialize in the Unity and Unreal and have been making games since 2020. I am interested in taking new programming challenges and designing fun game mechanics with the aspiration to lead a new generation of passionate game developers.
 ## Skills
 
 **Programming Languages:** C, C++, Python, C#, JavaScript, TypeScript, HTML/CSS, Bash\
@@ -15,7 +15,8 @@ Hey there! I'm Reuben Chavez, an ambitious Game Developer located in the Bay Are
 [![Computer Vison Rythm Beat Game](https://img.youtube.com/vi/rvNr5ELtRsU/0.jpg)](https://www.youtube.com/watch?v=rvNr5ELtRsU)\
 [Runic Rumble](https://artofthecards.github.io/RoguelikeDeckbuilder)
 
-## Currently Working on : 
+## Currently Working on :
+[Project Heart](https://www.darklightinteractivestudios.com/)
 [Loteria Rougelike](https://github.com/timpt0261/Loteria_Rougelike)
 
 ![Loteria Rougue Like Image(11/14/2025)](https://github.com/timpt0261/timpt0261/blob/main/LoteriaRougeLike.png "Loteria Rougelike Prototype")
@@ -25,6 +26,7 @@ Hey there! I'm Reuben Chavez, an ambitious Game Developer located in the Bay Are
 [![Food Eating Rougelike](https://img.youtube.com/vi/BDmEhV52rOI/0.jpg)](https://www.youtube.com/watch?v=BDmEhV52rOI)
 
 ## Games Published 
+[Calling All Humans](https://darklightinteractive.itch.io/calling-all-humans)
 [Permanence Break](https://store.steampowered.com/app/2928200/Permanence_Break/)\
 [Do Your Chores Ben](https://timpt0261.itch.io/do-your-chores-ben)\
 [P.I.E(Puzzle Intense Experince)](https://bluewalrus.itch.io/pie-puzzle-int)
